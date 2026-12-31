@@ -1,0 +1,16 @@
+/build/
+/src-tauri/target/
+/src-tauri/gen/
+
+# Local development notes, installers and runtime data
+/.claude/
+/CLAUDE.md
+/*.skill
+/*-setup.exe
+**/config.json
+**/traffic.json
+**/power-before.json
+*.log
+*.bak
+.env
+.env.*

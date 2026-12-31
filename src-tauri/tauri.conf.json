@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Deck Hub",
+  "identifier": "io.github.deckhub",
+  "build": { "frontendDist": "../ui" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [],
+    "security": { "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src ipc: http://ipc.localhost" }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["icons/icon.ico", "icons/icon.png"],
+    "resources": { "../build/deck-core.exe": "deck-core.exe", "../driver/": "driver/", "../alien-tools/": "alien-tools/" },
+    "windows": {
+      "nsis": { "installMode": "currentUser", "languages": ["SimpChinese"], "installerHooks": "hooks.nsh", "installerIcon": "icons/icon.ico", "uninstallerIcon": "icons/icon.ico" }
+    }
+  }
+}
